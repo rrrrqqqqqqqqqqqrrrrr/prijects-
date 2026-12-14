@@ -1,0 +1,5 @@
+# Copie para signing.properties (arquivo ignorado pelo Git) e preencha localmente.
+storeFile=/caminho/absoluto/para/BernzyModz-release.jks
+storePassword=COLOQUE_A_SENHA_DA_CHAVE
+keyAlias=bernzy-release
+keyPassword=COLOQUE_A_SENHA_DA_CHAVE
