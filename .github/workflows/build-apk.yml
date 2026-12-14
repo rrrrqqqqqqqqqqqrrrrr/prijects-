@@ -19,13 +19,10 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install Android NDK 27.3.13750724
         run: |
-          yes | sdkmanager --licenses || true
-          sdkmanager "ndk;27.3.13750724"
+          yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" --licenses || true
+          "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" "ndk;27.3.13750724"
 
       - name: Set up JDK 11 (for Gradle 6.7.1)
         uses: actions/setup-java@v4
